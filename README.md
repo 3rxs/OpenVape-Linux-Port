@@ -7,4 +7,6 @@ how to use:
 4. Launch Minecraft
 5. run vape.v4.injector.AppImage 
 6. press inject
-tested on Linux chachyOS fabric 1.21.11
+
+(tested on Linux chachyOS fabric 1.21.11)
+
